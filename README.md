@@ -108,6 +108,7 @@ Building, training, and orchestrating autonomous and swarm agents.
 | LLM Council | Andrej Karpathy's web app where several LLMs answer a query, anonymously peer-review each other's responses, and a "chairman" model synthesizes the final answer. | [github.com/karpathy/llm-council](https://github.com/karpathy/llm-council) | `OSS` `Free` |
 | claude-peers | MCP-based peer-discovery channel letting multiple running Claude Code instances find each other and message ad-hoc via a localhost broker. | [github.com/louislva/claude-peers-mcp](https://github.com/louislva/claude-peers-mcp) | `OSS` `Skill` |
 | Agency Agents | Catalog of 230+ specialized subagent personas — a whole "AI agency" across 15+ divisions including engineering, design, marketing, product, security, finance, and game dev, each a Markdown persona with its own voice, process, and deliverables. Ships native installers for Claude Code, Copilot, Cursor, OpenCode, Aider, and Windsurf, plus a desktop app. MIT. | [github.com/msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | `OSS` `Skill` |
+| Orkas | Open-source, local-first desktop AI workforce coordinated by a Commander through one chat. | [github.com/Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | `OSS` |
 
 ## Coding Agents & Dev Workflow
 
