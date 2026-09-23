@@ -306,6 +306,7 @@ Open-weight models you can download, fine-tune, and run yourself — LLMs, visio
 | Code-as-World | Research system and model family (VL-4B and VL-9B, Apache-2.0) that turns video observations into executable code representations of physical state and dynamics through iterative simulation and verification with MuJoCo and SAM 3; ships local inference, vLLM serving, and the QuantiPhy benchmark. | [github.com/MirroS-Lab/Code-as-World](https://github.com/MirroS-Lab/Code-as-World) | `OSS` |
 
 ## System & Dev Utilities
+- [NextReset](https://nextreset.ai/) - Independent, source-linked Codex reset history and official AI incident references, with a browser-local personal timer; no private account access or timing guarantees.
 
 Local machine, infrastructure, workflow automation, and analytics tools.
 
